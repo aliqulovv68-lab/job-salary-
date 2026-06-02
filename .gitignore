@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Data files (Katta ma'lumotlarni yuklamaslik tavsiya etiladi)
+data/
+Desktop/Datas/
+
+# Models (Katta model fayllarini yuklamaslik yoki LFS ishlatish kerak)
+models/*.pkl
+
+# Streamlit settings
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
